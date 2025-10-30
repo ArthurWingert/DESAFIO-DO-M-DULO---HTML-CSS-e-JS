@@ -1,0 +1,174 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.menu {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: #fffafa;
+  background-color: #33658a;
+  padding: 0 2em;
+  height: 4em;
+}
+
+.menu h1 a {
+  color: #fffafa;
+  text-decoration: none;
+  font-size: 1em;
+  font-weight: bold;
+}
+
+.logo img {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.navBar {
+  background-color: #2f4858;
+}
+
+.navBar ul {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 40px;
+  height: 3em;
+  list-style: none;
+}
+
+.navBar a {
+  color: #fffafa;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+.navBar a:hover {
+  color: #f6ae2d;
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: #f6ae2d;
+  min-height: 100vh;
+  padding: 2em;
+}
+
+.container h1 {
+  color: #2f4858;
+  margin-bottom: 1em;
+  font-size: 1.8em;
+}
+
+form {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2em;
+  width: 80%;
+  max-width: 900px;
+  background-color: #fffafa;
+  padding: 2em;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.15);
+}
+
+fieldset {
+  border: 2px solid #33658a;
+  border-radius: 10px;
+  padding: 1.5em;
+  background-color: #fdfdfd;
+  min-width: 0;
+}
+
+legend {
+  font-weight: bold;
+  color: #2f4858;
+  padding: 0 0.5em;
+}
+
+label {
+  display: block;
+  margin-top: 0.8em;
+  font-weight: 500;
+  color: #2f4858;
+}
+
+input,
+select {
+  width: 100%;
+  padding: 0.5em;
+  margin-top: 0.3em;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 1em;
+  background-color: #fff;
+}
+
+input:focus,
+select:focus {
+  border-color: #33658a;
+  outline: none;
+  box-shadow: 0 0 4px rgba(51, 101, 138, 0.5);
+}
+
+.buttonRegister {
+  margin-top: 40px;
+  display: flex;
+  justify-content: end;
+}
+
+.buttonRegister button {
+  width: 100px;
+  height: 30px;
+  border-radius: 5px;
+  background-color: #2f4858;
+  color: #fffafa;
+}
+
+footer {
+  background-color: #2f4858;
+  color: #fffafa;
+  text-align: center;
+  padding: 1em 0;
+  font-size: 0.9em;
+}
+
+@media (max-width: 800px) {
+  form {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .menu {
+    flex-direction: column;
+    gap: 0.5em;
+    height: auto;
+    padding: 1em;
+    text-align: center;
+  }
+
+  .navBar ul {
+    flex-direction: column;
+    gap: 10px;
+    height: auto;
+    padding: 0.5em 0;
+  }
+
+  .navBar a {
+    font-size: 1em;
+  }
+
+  .logo img {
+    width: 50px;
+    height: 50px;
+  }
+}

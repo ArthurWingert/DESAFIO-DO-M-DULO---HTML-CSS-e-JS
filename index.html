@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="index.css" />
+    <title>Casa do Pet - Cuidando do seu melhor amigo</title>
+  </head>
+
+  <body>
+    <header>
+      <div class="menu">
+        <h1><a href="index.html">Casa do Pet</a></h1>
+        <div class="logo">
+          <img src="./assets/logo.jpg" alt="Logo da Casa do Pet" />
+        </div>
+      </div>
+
+      <nav class="navBar">
+        <ul>
+          <li><a href="index.html">Atendimento</a></li>
+          <li><a href="register.html">Cadastros</a></li>
+          <li><a href="store.html">Loja</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section class="container">
+        <h1>Preencha o formulário de atendimento</h1>
+
+        <form action="register.html"  id="formdata">
+          <fieldset>
+            <legend>Dados do Tutor</legend>
+
+            <label for="guardian">Nome:</label>
+            <input type="text" id="guardian" name="guardian" required />
+
+            <label for="telehone">Telefone:</label>
+            <input type="tel" id="telephone" name="telephone" required />
+
+            <label for="address">Endereço:</label>
+            <input type="text" id="address" name="address" required />
+
+            <label for="servicedata">Data do atendimento:</label required>
+            <input type="date" id="servicedata" name="servicedata" />
+          </fieldset>
+
+          <fieldset>
+            <legend>Dados do Pet</legend>
+
+            <label for="petsname">Nome do Pet:</label>
+            <input type="text" id="petsname" name="petsname" required />
+
+            <label for="mien">Porte:</label>
+            <select id="mien" name="mien" required>
+              <option value="">Selecione o porte</option>
+              <option value="Pequeno">Pequeno</option>
+              <option value="Médio">Médio</option>
+              <option value="Gande">Grande</option>
+            </select>
+
+            <label for="age">Idade:</label>
+            <input type="number" id="age" name="age" min="0" />
+
+            <div class="buttonRegister">
+              <button type="button" onclick="register()">Cadastrar</button>
+            </div>
+          </fieldset>
+        </form>
+      </section>
+    </main>
+
+    <footer>
+      <p>&copy; Rua general Daltro Filho, Nº 5127 Hamburgo Velho - RS.</p>
+    </footer>
+
+    <script src="index.js"></script>
+  </body>
+</html>

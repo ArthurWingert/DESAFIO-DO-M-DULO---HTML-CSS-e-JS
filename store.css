@@ -1,0 +1,151 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.menu {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: #fffafa;
+  background-color: #33658a;
+  padding: 0 2em;
+  height: 4em;
+}
+
+.menu h1 a {
+  color: #fffafa;
+  text-decoration: none;
+  font-size: 1em;
+  font-weight: bold;
+}
+
+.logo img {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.navBar {
+  background-color: #2f4858;
+}
+
+.navBar ul {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 40px;
+  height: 3em;
+  list-style: none;
+}
+
+.navBar a {
+  color: #fffafa;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+.navBar a:hover {
+  color: #f6ae2d;
+}
+
+.boxcontainer {
+  background-color: #f6ae2d;
+  min-height: 100vh;
+}
+.storecontainer {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.5rem;
+  padding: 2rem;
+}
+
+.produto-card {
+  background-color: #fff;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  padding: 1rem;
+  text-align: center;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  cursor: pointer;
+}
+
+.produto-card:hover {
+  transform: scale(1.03);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+}
+
+.produto-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: contain;
+  margin-bottom: 0.5rem;
+}
+
+.produto-card h3 {
+  font-size: 1rem;
+  margin: 0.5rem 0;
+  color: #333;
+}
+
+.produto-card .preco {
+  color: #008000;
+  font-size: 1.2rem;
+  font-weight: bold;
+}
+
+.produto-card .parcelas {
+  color: #555;
+  font-size: 0.9rem;
+}
+
+.produto-card .frete {
+  color: #007b00;
+  font-weight: 500;
+  font-size: 0.9rem;
+}
+
+footer {
+  background-color: #2f4858;
+  color: #fffafa;
+  text-align: center;
+  padding: 1em 0;
+  font-size: 0.9em;
+}
+
+@media (max-width: 800px) {
+  .form {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .menu {
+    flex-direction: column;
+    gap: 0.5em;
+    height: auto;
+    padding: 1em;
+    text-align: center;
+  }
+
+  .navBar ul {
+    flex-direction: column;
+    gap: 10px;
+    height: auto;
+    padding: 0.5em 0;
+  }
+
+  .navBar a {
+    font-size: 1em;
+  }
+
+  .logo img {
+    width: 50px;
+    height: 50px;
+  }
+}
